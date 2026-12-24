@@ -1,0 +1,7 @@
+*.[Pp][Dd][Ff]
+.venv/
+__pycache__/
+dist/
+build/
+*.spec
+*.zip
